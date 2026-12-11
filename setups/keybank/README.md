@@ -7,13 +7,19 @@
 ## نصب (یک خط)
 
 ```bash
-bash shen-bank-install.sh
+curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/install.sh | bash -s -- keybank --yes
+```
+
+یا با نصب‌کننده‌ی تک‌فایلی:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/setups/keybank/dist/shen-bank-install.sh | bash
 ```
 
 یا اگر پوشه‌ی کامل را داری:
 
 ```bash
-bash shen-keybank/install.sh --yes
+bash install.sh --yes
 ```
 
 نصب‌کننده خودش Node را چک می‌کند، اسکریپت‌ها را در `~/.config/keybank` می‌گذارد،

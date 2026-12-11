@@ -12,13 +12,13 @@ rm -rf "$DIST" build
 mkdir -p "$DIST" build/pkg build/skill/assets
 
 # --- plain source
-cp -a bin lib catalog install.sh README.fa.md build/pkg/
+cp -a bin lib catalog install.sh README.md build/pkg/
 tar -C build/pkg -czf "$DIST/shen-keybank.tar.gz" .
 echo "  $DIST/shen-keybank.tar.gz"
 
 # --- skill (SKILL.md + assets/)
-cp -a skill/SKILL.md build/skill/
-cp -a bin lib catalog install.sh README.fa.md build/skill/assets/
+cp -a ../../skills/keybank/SKILL.md build/skill/
+cp -a bin lib catalog install.sh README.md build/skill/assets/
 tar -C build/skill -czf "$DIST/shen-bank-skill.tar.gz" .
 echo "  $DIST/shen-bank-skill.tar.gz"
 

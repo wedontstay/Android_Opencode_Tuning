@@ -14,7 +14,13 @@ command.
 
 ## Install (idempotent)
 
-Run from the folder that contains `install.sh` (this skill's `assets/`):
+One line (recommended):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/install.sh | bash -s -- keybank --yes
+```
+
+Or, from a folder that contains `install.sh` (this skill's `assets/` when bundled):
 
 ```bash
 bash assets/install.sh --yes
@@ -25,8 +31,9 @@ It: checks Node, copies scripts to `~/.config/keybank`, installs the CLI
 cron, and creates familiar wrappers (`~/.config/termux-proxies.sh`,
 `~/.config/keybank.sh`, `~/.config/bank-watchdog.sh`).
 
-Prefer to keep everything self-contained: if `assets/` is missing, ask the user
-to install with the single-file script `shen-bank-install.sh`.
+Prefer to keep everything self-contained: if `assets/` is missing (skill installed alone),
+use the one-line installer above or the single-file script `shen-bank-install.sh`
+(`setups/keybank/dist/` in the tuning repo).
 
 ## Add a provider
 
