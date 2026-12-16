@@ -13,19 +13,19 @@
 ### OpenCode (پیش‌فرض — در `~/.config/opencode/skills/`)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/install.sh | bash -s -- portable-android-build
+curl -fsSL https://raw.githubusercontent.com/wedontstay/Android_Opencode_Tuning/main/install.sh | bash -s -- portable-android-build
 ```
 
 ### Claude Code (در `~/.claude/skills/` — OpenCode هم این مسیر را می‌خواند)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/install.sh | bash -s -- portable-android-build --claude
+curl -fsSL https://raw.githubusercontent.com/wedontstay/Android_Opencode_Tuning/main/install.sh | bash -s -- portable-android-build --claude
 ```
 
 ### فقط همین پروژه (در `./.opencode/skills/`)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/install.sh | bash -s -- portable-android-build --project
+curl -fsSL https://raw.githubusercontent.com/wedontstay/Android_Opencode_Tuning/main/install.sh | bash -s -- portable-android-build --project
 ```
 
 ---

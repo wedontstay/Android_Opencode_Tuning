@@ -7,13 +7,13 @@
 ## نصب (یک خط)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/install.sh | bash -s -- keybank --yes
+curl -fsSL https://raw.githubusercontent.com/wedontstay/Android_Opencode_Tuning/main/install.sh | bash -s -- keybank --yes
 ```
 
 یا با نصب‌کننده‌ی تک‌فایلی:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/setups/keybank/dist/shen-bank-install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/wedontstay/Android_Opencode_Tuning/main/setups/keybank/dist/shen-bank-install.sh | bash
 ```
 
 یا اگر پوشه‌ی کامل را داری:

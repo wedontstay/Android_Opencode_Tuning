@@ -22,7 +22,7 @@
 > …
 ```
 
-- لینک اختصاصی: `https://github.com/aishervin/Android_Opencode_Tuning/blob/main/strategies/<id>.md`
+- لینک اختصاصی: `https://github.com/wedontstay/Android_Opencode_Tuning/blob/main/strategies/<id>.md`
 
 ## استراتژی‌های فعلی
 

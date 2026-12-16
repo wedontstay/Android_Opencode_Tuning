@@ -6,13 +6,13 @@
 ## نصب کامل (ستاپ + اسکیل)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/install.sh | bash -s -- keybank --yes
+curl -fsSL https://raw.githubusercontent.com/wedontstay/Android_Opencode_Tuning/main/install.sh | bash -s -- keybank --yes
 ```
 
 ## نصب فقط اسکیل
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/install.sh | bash -s -- keybank --skill-only
+curl -fsSL https://raw.githubusercontent.com/wedontstay/Android_Opencode_Tuning/main/install.sh | bash -s -- keybank --skill-only
 ```
 
 📄 [مشاهده‌ی SKILL.md](SKILL.md) · [راهنمای ستاپ](../../setups/keybank/README.md)

@@ -17,7 +17,7 @@ command.
 One line (recommended):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/install.sh | bash -s -- keybank --yes
+curl -fsSL https://raw.githubusercontent.com/wedontstay/Android_Opencode_Tuning/main/install.sh | bash -s -- keybank --yes
 ```
 
 Or, from a folder that contains `install.sh` (this skill's `assets/` when bundled):

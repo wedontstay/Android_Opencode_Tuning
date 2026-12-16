@@ -12,7 +12,7 @@
 ## نصب
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/install.sh | bash -s -- <id> [--claude|--project]
+curl -fsSL https://raw.githubusercontent.com/wedontstay/Android_Opencode_Tuning/main/install.sh | bash -s -- <id> [--claude|--project]
 ```
 
 - پیش‌فرض: `~/.config/opencode/skills/<id>/`

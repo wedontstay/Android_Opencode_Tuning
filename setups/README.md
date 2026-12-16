@@ -13,7 +13,7 @@
 ## نصب
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/main/install.sh | bash -s -- <id> [گزینه‌های ستاپ]
+curl -fsSL https://raw.githubusercontent.com/wedontstay/Android_Opencode_Tuning/main/install.sh | bash -s -- <id> [گزینه‌های ستاپ]
 ```
 
 ## ستاپ‌های فعلی
@@ -21,3 +21,4 @@ curl -fsSL https://raw.githubusercontent.com/aishervin/Android_Opencode_Tuning/m
 | id | توضیح |
 |---|---|
 | [`keybank`](keybank/) | بانک کلید گردشی برای OpenCode (پروکسی محلی + CLI `shen-bank`) |
+| [`rtl-chat`](rtl-chat/) | قاعده‌ی نوشتار فارسی/انگلیسی در چت (نصب در `AGENTS.md`) + بسته‌ی راهنمای قابل اشتراک |
